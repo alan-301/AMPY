@@ -1,0 +1,53 @@
+// ==========================================================================
+// Accesibilidad y utilidades de carga
+// ==========================================================================
+@use '../base' as *;
+
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: -9999px;
+  padding: 10px 18px;
+  font-weight: 700;
+  color: $azul-profundo;
+  background: $cian-marca;
+  border-radius: 0 0 8px 0;
+  z-index: 2000;
+
+  &:focus {
+    left: 0;
+  }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible + .slider {
+  @include anillo-foco;
+}
+
+.light-mode {
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible + .slider {
+    outline-color: $azul-enlace-claro;
+  }
+}
+
+// Sin animaciones mientras carga la página (evita el parpadeo de tema)
+.sin-transicion {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}
+
+// Respeta la preferencia del sistema de reducir el movimiento
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

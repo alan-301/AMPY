@@ -1,0 +1,5 @@
+// Punto de entrada de layout/: @use 'layout' en app.scss carga todo
+@forward 'header';
+@forward 'nav';
+@forward 'main';
+@forward 'footer';

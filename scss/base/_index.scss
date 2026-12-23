@@ -1,0 +1,4 @@
+// Punto de entrada de base/: expone variables y mixins con un solo @use
+//   @use '../base' as *;
+@forward 'variables';
+@forward 'mixins';

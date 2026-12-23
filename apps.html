@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo de Aplicaciones Móviles | AMPY</title>
+    <meta name="description" content="Desarrollo de aplicaciones móviles a la medida para Android y iOS: análisis, diseño, desarrollo, pruebas y soporte.">
+    <!-- Aplica el tema guardado ANTES de pintar la página (evita el parpadeo al cambiar de página) -->
+    <script>
+        (function () {
+            var h = document.documentElement;
+            h.classList.add('js', 'sin-transicion');
+            try {
+                if (localStorage.getItem('ampy-tema') === 'claro') { h.classList.add('light-mode'); }
+            } catch (e) { /* sin almacenamiento: se queda en modo oscuro */ }
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header>
+        <div class="logo">
+            <a href="index.html" class="dont"><img src="img/logo_men.png" alt="AMPY - Desarrollo y Soluciones Tecnológicas (ir al inicio)"></a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+            <span class="menu-toggle__barras" aria-hidden="true"></span>
+        </button>
+
+        <nav class="contenido" id="menu-principal" aria-label="Menú principal">
+            <div class="cont-dark">
+                <label class="caja">
+                    <input type="checkbox" id="checkbox" class="cambiar_color" aria-label="Cambiar entre modo oscuro y modo claro">
+                    <span class="slider" aria-hidden="true"></span>
+                </label>
+            </div>
+            <!-- Elemento con submenú desplegable -->
+            <div class="dropdown">
+                <a class="nav" href="index.html#servicios" aria-haspopup="true">Nuestros Servicios ▾</a>
+
+                <div class="cont-serv">
+                    <a class="dropdown-item" href="redes-camaras.html">Soporte de Redes y Cámaras</a>
+                    <a class="dropdown-item" href="mantenimiento.html">Mantenimiento de Equipos</a>
+                    <a class="dropdown-item" href="desarrollo.html">Desarrollo Web</a>
+                    <a class="dropdown-item" href="apps.html">Desarrollo de Apps</a>
+                </div>
+            </div>
+            <a class="nav" href="nosotros.html">Sobre Nosotros</a>
+            <a class="btn-cta" href="index.html#contacto">Contacto / Cotizar</a>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <div class="content-container">
+            <div class="page-header">
+                <span class="badge">Servicio</span>
+                <h1 class="page-title">Desarrollo de aplicaciones móviles</h1>
+                <p class="lead">Creamos aplicaciones a la medida que simplifican procesos y acercan tu negocio a tus clientes, desde la idea inicial hasta su puesta en marcha.</p>
+                <div class="hero-actions">
+                    <a class="btn-cta" href="index.html?servicio=Desarrollo%20de%20apps#formulario">Solicitar cotización</a>
+                    <a class="btn-secondary" href="index.html#servicios">Ver todos los servicios</a>
+                </div>
+            </div>
+
+            <section class="about-card">
+                <h2 class="section-title">¿Qué incluye?</h2>
+                <p class="section-intro">Cada aplicación se diseña según los objetivos y la operación de tu negocio.</p>
+                <ul class="check-list">
+                    <li><strong>Análisis de requerimientos:</strong> definimos funciones, usuarios y prioridades antes de desarrollar.</li>
+                    <li><strong>Diseño de interfaz y experiencia (UI/UX):</strong> pantallas claras y fáciles de usar.</li>
+                    <li><strong>Desarrollo para Android y iOS:</strong> aplicaciones móviles que funcionan en los dispositivos de tus usuarios.</li>
+                    <li><strong>Integraciones:</strong> conexión con bases de datos, servicios externos y APIs.</li>
+                    <li><strong>Pruebas:</strong> verificación del funcionamiento en distintos dispositivos antes de la entrega.</li>
+                    <li><strong>Publicación:</strong> asesoría para publicar la aplicación en las tiendas oficiales.</li>
+                    <li><strong>Mantenimiento:</strong> actualizaciones, corrección de errores y nuevas funciones después del lanzamiento.</li>
+                </ul>
+            </section>
+            <section class="why-section">
+                <h2 class="why-title">Ejemplos de aplicaciones</h2>
+                <div class="cards-grid">
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">🛒</div>
+                    <h3 class="card-heading">Pedidos y catálogos</h3>
+                    <p class="card-description">Permite que tus clientes consulten productos y realicen pedidos desde su celular.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">📅</div>
+                    <h3 class="card-heading">Reservas y citas</h3>
+                    <p class="card-description">Gestiona agendas y confirmaciones de forma automática.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">📊</div>
+                    <h3 class="card-heading">Herramientas internas</h3>
+                    <p class="card-description">Controla inventarios, tareas o reportes de tu equipo desde cualquier lugar.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">🔔</div>
+                    <h3 class="card-heading">Comunicación con clientes</h3>
+                    <p class="card-description">Mantén informados a tus usuarios con avisos y novedades.</p>
+                </div>
+                </div>
+            </section>
+            <section class="why-section">
+                <h2 class="why-title">Beneficios</h2>
+                <div class="cards-grid">
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">🎯</div>
+                    <h3 class="card-heading">Hecha a tu medida</h3>
+                    <p class="card-description">Solo incluye lo que tu negocio necesita, sin funciones de más.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">📲</div>
+                    <h3 class="card-heading">Cercanía con tus clientes</h3>
+                    <p class="card-description">Una presencia directa en el celular de tus usuarios.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">🔄</div>
+                    <h3 class="card-heading">Procesos más ágiles</h3>
+                    <p class="card-description">Menos trabajo manual y menos errores en tu operación diaria.</p>
+                </div>
+                </div>
+            </section>
+            <section class="why-section">
+                <h2 class="why-title">Cómo trabajamos</h2>
+                <div class="cards-grid">
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">1</span>
+                    <h3 class="card-heading">Descubrimiento</h3>
+                    <p class="card-description">Conversamos sobre tu idea, tus usuarios y tus objetivos.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">2</span>
+                    <h3 class="card-heading">Diseño</h3>
+                    <p class="card-description">Presentamos los prototipos de las pantallas para tu aprobación.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">3</span>
+                    <h3 class="card-heading">Desarrollo y pruebas</h3>
+                    <p class="card-description">Construimos la aplicación y la probamos en distintos dispositivos.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">4</span>
+                    <h3 class="card-heading">Lanzamiento y soporte</h3>
+                    <p class="card-description">Publicamos la aplicación y damos seguimiento y mantenimiento.</p>
+                </div>
+                </div>
+            </section>
+            <section class="cta-band">
+                <h2>¿Tienes una idea para una aplicación?</h2>
+                <p>Cuéntanos qué necesitas y te enviaremos una propuesta clara, sin compromiso y sin servicios innecesarios.</p>
+                <a class="btn-cta" href="index.html#contacto">Contacto / Cotizar</a>
+                <div class="other-services" aria-label="Otros servicios de AMPY">
+                    <a href="redes-camaras.html">Soporte de Redes y Cámaras</a><a href="mantenimiento.html">Mantenimiento de Equipos</a><a href="desarrollo.html">Desarrollo Web</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <div class="footer-brand">AMPY</div>
+                <div class="footer-tagline">Desarrollo y Soluciones Tecnológicas</div>
+            </div>
+
+            <div class="footer-contact">
+                <a href="tel:+525656822864"><span aria-hidden="true">📱</span> +52 56 5682 2864</a>
+                <a href="mailto:contacto@ampy.com"><span aria-hidden="true">📧</span> contacto@ampy.com</a>
+            </div>
+        </div>
+
+        <p>&copy; 2026 - AMPY | Desarrollo y Soluciones Tecnológicas.<br> Todos los derechos reservados.</p>
+    </footer>
+    <script src="visual.js"></script>
+</body>
+
+</html>

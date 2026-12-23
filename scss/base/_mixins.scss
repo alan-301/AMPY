@@ -1,0 +1,66 @@
+// ==========================================================================
+// Mixins reutilizables: media queries, flexbox, grid y utilidades
+// ==========================================================================
+@use 'sass:map';
+@use 'variables' as v;
+
+// --- Media query Mobile First: aplica desde el breakpoint hacia arriba ---
+// Uso: @include bp-up(md) { ... }
+@mixin bp-up($nombre) {
+  $ancho: map.get(v.$breakpoints, $nombre);
+
+  @if $ancho == null {
+    @error 'Breakpoint desconocido: "#{$nombre}". Usa: sm, md, lg o xl.';
+  }
+
+  @media (min-width: $ancho) {
+    @content;
+  }
+}
+
+// --- Flexbox ---
+@mixin flex($direccion: row, $justificar: flex-start, $alinear: stretch, $espacio: 0, $envolver: nowrap) {
+  display: flex;
+  flex-direction: $direccion;
+  flex-wrap: $envolver;
+  justify-content: $justificar;
+  align-items: $alinear;
+  gap: $espacio;
+}
+
+// Centra el contenido horizontal y verticalmente
+@mixin flex-centro($direccion: row, $espacio: 0) {
+  @include flex($direccion, center, center, $espacio);
+}
+
+// --- Grid ---
+// Columnas automáticas que nunca desbordan en pantallas muy angostas
+@mixin grid-auto($minimo, $espacio: 0) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, #{$minimo}), 1fr));
+  gap: $espacio;
+}
+
+// --- Temas: convierte un mapa de Sass en variables CSS ---
+@mixin definir-tema($mapa) {
+  @each $nombre, $valor in $mapa {
+    --#{$nombre}: #{$valor};
+  }
+}
+
+// --- Utilidades ---
+@mixin anillo-foco($color: v.$cian-claro) {
+  outline: 3px solid $color;
+  outline-offset: 3px;
+}
+
+@mixin boton-base {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: v.$radio-boton;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}

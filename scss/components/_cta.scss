@@ -1,0 +1,49 @@
+// ==========================================================================
+// Banda de llamada a la acción y enlaces a otros servicios
+// ==========================================================================
+@use '../base' as *;
+
+.cta-band {
+  margin-bottom: 40px;
+  padding: 30px 20px;
+  text-align: center;
+  background: var(--card_quien);
+  border: 1px solid var(--border-cyan);
+  border-radius: $radio-tarjeta;
+  box-shadow: var(--box-shadow);
+
+  @include bp-up(md) {
+    padding: 40px 30px;
+  }
+
+  h2 {
+    margin: 0 0 10px;
+    font-size: 1.6rem;
+    color: var(--strong-text);
+  }
+
+  p {
+    max-width: 620px;
+    margin: 0 auto 22px;
+    color: var(--body-text);
+  }
+}
+
+.other-services {
+  @include flex(row, center, stretch, 10px, wrap);
+  margin-top: 20px;
+
+  a {
+    padding: 6px 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--heading-color);
+    border: 1px solid var(--border-cyan);
+    border-radius: 20px;
+
+    &:hover {
+      background: var(--bg-card-hover);
+    }
+  }
+}

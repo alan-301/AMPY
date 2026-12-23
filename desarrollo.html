@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo Web | AMPY</title>
+    <meta name="description" content="Diseño y desarrollo de sitios web responsivos: páginas corporativas, landing pages, blogs y tiendas en línea. Conoce nuestros proyectos.">
+    <!-- Aplica el tema guardado ANTES de pintar la página (evita el parpadeo al cambiar de página) -->
+    <script>
+        (function () {
+            var h = document.documentElement;
+            h.classList.add('js', 'sin-transicion');
+            try {
+                if (localStorage.getItem('ampy-tema') === 'claro') { h.classList.add('light-mode'); }
+            } catch (e) { /* sin almacenamiento: se queda en modo oscuro */ }
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header>
+        <div class="logo">
+            <a href="index.html" class="dont"><img src="img/logo_men.png" alt="AMPY - Desarrollo y Soluciones Tecnológicas (ir al inicio)"></a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+            <span class="menu-toggle__barras" aria-hidden="true"></span>
+        </button>
+
+        <nav class="contenido" id="menu-principal" aria-label="Menú principal">
+            <div class="cont-dark">
+                <label class="caja">
+                    <input type="checkbox" id="checkbox" class="cambiar_color" aria-label="Cambiar entre modo oscuro y modo claro">
+                    <span class="slider" aria-hidden="true"></span>
+                </label>
+            </div>
+            <!-- Elemento con submenú desplegable -->
+            <div class="dropdown">
+                <a class="nav" href="index.html#servicios" aria-haspopup="true">Nuestros Servicios ▾</a>
+
+                <div class="cont-serv">
+                    <a class="dropdown-item" href="redes-camaras.html">Soporte de Redes y Cámaras</a>
+                    <a class="dropdown-item" href="mantenimiento.html">Mantenimiento de Equipos</a>
+                    <a class="dropdown-item" href="desarrollo.html">Desarrollo Web</a>
+                    <a class="dropdown-item" href="apps.html">Desarrollo de Apps</a>
+                </div>
+            </div>
+            <a class="nav" href="nosotros.html">Sobre Nosotros</a>
+            <a class="btn-cta" href="index.html#contacto">Contacto / Cotizar</a>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <div class="content-container">
+            <div class="page-header">
+                <span class="badge">Servicio</span>
+                <h1 class="page-title">Desarrollo de sitios web</h1>
+                <p class="lead">Diseñamos y programamos sitios web claros, rápidos y adaptables a cualquier pantalla, para que tu negocio tenga una presencia profesional en internet.</p>
+                <div class="hero-actions">
+                    <a class="btn-cta" href="index.html?servicio=Desarrollo%20web#formulario">Cotizar mi sitio web</a>
+                    <a class="btn-secondary" href="index.html#servicios">Ver todos los servicios</a>
+                </div>
+            </div>
+
+            <section class="about-card">
+                <h2 class="section-title">¿Qué incluye?</h2>
+                <p class="section-intro">Desde una página sencilla hasta una tienda en línea, adaptamos el proyecto a tu presupuesto y objetivos.</p>
+                <ul class="check-list">
+                    <li><strong>Sitios corporativos y landing pages:</strong> páginas que presentan tu negocio y generan contactos.</li>
+                    <li><strong>Tiendas en línea:</strong> catálogo de productos y estructura lista para vender.</li>
+                    <li><strong>Blogs y sitios de contenido:</strong> diseño enfocado en la lectura y en la facilidad de actualización.</li>
+                    <li><strong>Diseño responsivo:</strong> se visualiza correctamente en celulares, tabletas y computadoras.</li>
+                    <li><strong>Optimización básica (SEO):</strong> estructura y contenido preparados para aparecer mejor en buscadores.</li>
+                    <li><strong>Contacto directo:</strong> formularios, enlaces de correo o mensajería y mapas de ubicación.</li>
+                    <li><strong>Dominio y publicación:</strong> asesoría para elegir tu dominio y poner el sitio en línea.</li>
+                </ul>
+            </section>
+            <section class="why-section">
+                <h2 class="why-title">Beneficios</h2>
+                <div class="cards-grid">
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">🌟</div>
+                    <h3 class="card-heading">Imagen profesional</h3>
+                    <p class="card-description">Un sitio cuidado genera confianza desde la primera visita.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">📱</div>
+                    <h3 class="card-heading">Disponible en cualquier dispositivo</h3>
+                    <p class="card-description">Tus clientes te encuentran desde donde estén.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">⚡</div>
+                    <h3 class="card-heading">Carga rápida</h3>
+                    <p class="card-description">Código ligero y ordenado para una mejor experiencia de navegación.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">♿</div>
+                    <h3 class="card-heading">Accesible y claro</h3>
+                    <p class="card-description">Buenas prácticas de lectura y navegación para todos los usuarios.</p>
+                </div>
+                </div>
+            </section>
+            <section class="why-section">
+                <h2 class="why-title">Cómo trabajamos</h2>
+                <div class="cards-grid">
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">1</span>
+                    <h3 class="card-heading">Planeación</h3>
+                    <p class="card-description">Definimos objetivos, estructura y contenido del sitio.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">2</span>
+                    <h3 class="card-heading">Diseño</h3>
+                    <p class="card-description">Proponemos la imagen visual para tu aprobación.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">3</span>
+                    <h3 class="card-heading">Desarrollo y pruebas</h3>
+                    <p class="card-description">Programamos el sitio y lo revisamos en distintos dispositivos.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">4</span>
+                    <h3 class="card-heading">Publicación y soporte</h3>
+                    <p class="card-description">Lo ponemos en línea y damos seguimiento y mantenimiento.</p>
+                </div>
+                </div>
+            </section>
+            <section class="why-section" id="proyectos">
+                <h2 class="why-title">Proyectos realizados</h2>
+                <p class="section-intro">Algunos ejemplos de sitios que hemos desarrollado.</p>
+            </section>
+
+            <div class="portfolio-grid">
+                <div class="card">
+                    <div class="card-image" role="img" aria-label="Vista previa del proyecto Restaurante Mexi" style="background-image: url('img/restaurante.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Restaurante Mexi</h3>
+                        <p>Landing page con menú interactivo y diseño responsivo.</p>
+                        <a href="https://restauran-mexi.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Ver sitio de Restaurante Mexi (se abre en una pestaña nueva)">Ver sitio</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image" role="img" aria-label="Vista previa del proyecto Techno &amp; EDM Festival" style="background-image: url('img/festival.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Techno &amp; EDM Festival</h3>
+                        <p>Sitio para eventos con galería de fotos y calendario de artistas.</p>
+                        <a href="https://festival201.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Ver sitio de Techno &amp; EDM Festival (se abre en una pestaña nueva)">Ver sitio</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image" role="img" aria-label="Vista previa del proyecto Gimnasio Fit" style="background-image: url('img/gimnasio.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Gimnasio Fit</h3>
+                        <p>Diseño enfocado en la conversión y en la presentación de planes de entrenamiento.</p>
+                        <a href="https://gmy201.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Ver sitio de Gimnasio Fit (se abre en una pestaña nueva)">Ver sitio</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image" role="img" aria-label="Vista previa del proyecto Blog de Café" style="background-image: url('img/blog_cafe.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Blog de Café</h3>
+                        <p>Plataforma de contenido con enfoque en la legibilidad y un diseño temático.</p>
+                        <a href="https://miblogde-cafe.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Ver sitio de Blog de Café (se abre en una pestaña nueva)">Ver sitio</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image" role="img" aria-label="Vista previa del proyecto Clínica Dental" style="background-image: url('img/clinica.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Clínica Dental</h3>
+                        <p>Sitio corporativo de salud orientado a la conversión y a la presentación de servicios dentales.</p>
+                        <a href="https://clinica201.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Ver sitio de Clínica Dental (se abre en una pestaña nueva)">Ver sitio</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image" role="img" aria-label="Vista previa del proyecto Servicios Freelancer" style="background-image: url('img/servicio.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Servicios Freelancer</h3>
+                        <p>Portafolio personal diseñado para destacar habilidades y servicios digitales.</p>
+                        <a href="https://servicios-freenlancer.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Ver sitio de Servicios Freelancer (se abre en una pestaña nueva)">Ver sitio</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image" role="img" aria-label="Vista previa del proyecto Front-End Store" style="background-image: url('img/store.jpg');"></div>
+                    <div class="card-content">
+                        <h3>Front-End Store</h3>
+                        <p>Tienda virtual con catálogo de productos y arquitectura CSS moderna.</p>
+                        <a href="https://tiendaplayers.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" aria-label="Ver sitio de Front-End Store (se abre en una pestaña nueva)">Ver sitio</a>
+                    </div>
+                </div>
+            </div>
+
+            <section class="cta-band">
+                <h2>¿Quieres un sitio web para tu negocio?</h2>
+                <p>Cuéntanos qué necesitas y te enviaremos una propuesta clara, sin compromiso y sin servicios innecesarios.</p>
+                <a class="btn-cta" href="index.html#contacto">Contacto / Cotizar</a>
+                <div class="other-services" aria-label="Otros servicios de AMPY">
+                    <a href="redes-camaras.html">Soporte de Redes y Cámaras</a><a href="mantenimiento.html">Mantenimiento de Equipos</a><a href="apps.html">Desarrollo de Apps</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <div class="footer-brand">AMPY</div>
+                <div class="footer-tagline">Desarrollo y Soluciones Tecnológicas</div>
+            </div>
+
+            <div class="footer-contact">
+                <a href="tel:+525656822864"><span aria-hidden="true">📱</span> +52 56 5682 2864</a>
+                <a href="mailto:contacto@ampy.com"><span aria-hidden="true">📧</span> contacto@ampy.com</a>
+            </div>
+        </div>
+
+        <p>&copy; 2026 - AMPY | Desarrollo y Soluciones Tecnológicas.<br> Todos los derechos reservados.</p>
+    </footer>
+    <script src="visual.js"></script>
+</body>
+
+</html>

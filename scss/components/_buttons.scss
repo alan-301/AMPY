@@ -1,0 +1,58 @@
+// ==========================================================================
+// Botones
+// ==========================================================================
+@use '../base' as *;
+
+// Botón principal de llamada a la acción
+.btn-cta {
+  @include boton-base;
+  color: $azul-profundo; // Texto oscuro: contraste AA sobre el cian
+  background: linear-gradient(135deg, var(--accent-cyan), #{$cian-claro});
+  box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3);
+  transition: var(--transition);
+
+  &:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, #{$cian-claro}, var(--accent-cyan));
+    box-shadow: 0 6px 20px rgb(14, 83, 112);
+  }
+}
+
+.btn-secondary {
+  @include boton-base;
+  color: var(--heading-color);
+  border: 2px solid var(--heading-color);
+  transition: var(--transition);
+
+  &:hover {
+    transform: translateY(-2px);
+    background: var(--bg-card-hover);
+  }
+}
+
+// Botón de las tarjetas del portafolio
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: var(--bg-dark);
+  background: var(--primary-color);
+  border-radius: 5px;
+  transition: opacity 0.3s;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+// Botón de envío del formulario (ancho completo en móvil)
+.btn-whatsapp {
+  justify-self: stretch;
+  text-align: center;
+  border: none;
+
+  @include bp-up(md) {
+    justify-self: start;
+  }
+}

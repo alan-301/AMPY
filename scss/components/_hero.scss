@@ -1,0 +1,89 @@
+// ==========================================================================
+// Encabezados de página, títulos y textos de sección
+// ==========================================================================
+@use '../base' as *;
+
+.badge {
+  display: inline-block;
+  padding: 6px 18px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: $azul-profundo;
+  background-color: $cian-marca;
+  border-radius: 20px;
+}
+
+.page-title {
+  margin: 18px 0 12px;
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--strong-text);
+
+  @include bp-up(md) {
+    font-size: 2.4rem;
+  }
+}
+
+.slogan {
+  margin-top: 18px;
+  font-size: 1.5rem;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--slogan-color);
+
+  @include bp-up(md) {
+    font-size: 2rem;
+  }
+
+  span {
+    font-weight: 700;
+    font-style: normal;
+    color: var(--strong-text);
+    border-bottom: 2px solid $cian-marca;
+  }
+}
+
+.lead {
+  max-width: 780px;
+  margin: 0 auto 28px;
+  font-size: 1.1rem;
+  color: var(--body-text);
+}
+
+.hero-actions {
+  @include flex(row, center, stretch, 14px, wrap);
+}
+
+.section-title,
+.why-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--heading-color);
+}
+
+.section-title {
+  margin-bottom: 15px;
+}
+
+.why-title {
+  margin-bottom: 25px;
+}
+
+.about-text {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--body-text);
+
+  strong {
+    color: var(--strong-text);
+  }
+}
+
+.section-intro {
+  margin: 0 0 20px;
+  color: var(--body-text);
+}

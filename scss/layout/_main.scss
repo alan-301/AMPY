@@ -1,0 +1,32 @@
+// ==========================================================================
+// Contenedor principal y encabezados de página
+// ==========================================================================
+@use '../base' as *;
+
+main {
+  min-height: calc(100vh - 180px);
+  padding: 30px 16px;
+
+  @include bp-up(md) {
+    padding: 50px 20px;
+  }
+}
+
+.content-container {
+  max-width: $ancho-contenedor;
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: 40px;
+  text-align: center;
+
+  @include bp-up(md) {
+    margin-bottom: 50px;
+  }
+}
+
+// Reservado para el visor 3D (actualmente sin uso)
+.contenedor-3d {
+  @include flex-centro;
+}

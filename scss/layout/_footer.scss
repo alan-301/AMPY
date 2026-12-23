@@ -1,0 +1,75 @@
+// ==========================================================================
+// Pie de página (Mobile First)
+// ==========================================================================
+@use '../base' as *;
+
+footer {
+  margin-top: 60px;
+  padding: 2.5rem 1rem 2rem;
+  font-size: 0.9rem;
+  text-align: center;
+  color: var(--body-text);
+  background-color: var(--footer-bg);
+  border-top: 1px solid #00b4d833;
+  transition: $transicion-tema;
+
+  @include bp-up(md) {
+    padding: 2.5rem 2rem 2rem;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.footer-container {
+  @include flex(column, center, center, 20px, wrap);
+  max-width: $ancho-contenedor;
+  margin: 0 auto;
+  padding: 0 20px 30px;
+  text-align: center;
+
+  @include bp-up(md) {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+.footer-brand {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  color: var(--heading-color);
+}
+
+.footer-tagline {
+  font-size: 0.85rem;
+  color: var(--body-text);
+}
+
+.footer-contact {
+  @include flex(column, flex-start, center, 6px);
+  font-size: 0.9rem;
+  color: var(--body-text);
+  text-align: center;
+
+  @include bp-up(md) {
+    align-items: flex-end;
+    text-align: right;
+  }
+}
+
+.footer-bottom {
+  padding: 15px 20px;
+  font-size: 0.8rem;
+  text-align: center;
+  color: #6c757d;
+  background-color: #040814;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}

@@ -1,0 +1,8 @@
+// ==========================================================================
+// AMPY - Hoja de estilos principal
+// Compila con:  npm run build   (genera css/app.css)
+// Arquitectura: base/ -> layout/ -> components/
+// ==========================================================================
+@use 'base/globales';
+@use 'layout';
+@use 'components';

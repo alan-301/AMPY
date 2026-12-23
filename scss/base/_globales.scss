@@ -1,0 +1,40 @@
+// ==========================================================================
+// Estilos globales: variables de tema, body y utilidades generales
+// ==========================================================================
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// Modo oscuro por defecto
+:root {
+  @include definir-tema($tema-oscuro);
+}
+
+// Modo claro: la clase se agrega al <html> desde un script en el <head>
+// para que el tema correcto se aplique antes del primer pintado.
+.light-mode {
+  @include definir-tema($tema-claro);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: $fuente-base;
+  line-height: 1.6;
+  color: var(--text-light);
+  background-color: var(--bg-dark);
+  transition: $transicion-tema;
+}
+
+img {
+  max-width: 100%;
+}
+
+// Asegura que el atributo hidden siempre oculte el elemento
+[hidden] {
+  display: none !important;
+}

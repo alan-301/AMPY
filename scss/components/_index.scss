@@ -1,0 +1,9 @@
+// Punto de entrada de components/: @use 'components' en app.scss carga todo
+@forward 'theme-toggle';
+@forward 'buttons';
+@forward 'hero';
+@forward 'cards';
+@forward 'listas';
+@forward 'cta';
+@forward 'formulario';
+@forward 'accesibilidad';

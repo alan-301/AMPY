@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMPY | Desarrollo y Soluciones Tecnológicas</title>
+    <meta name="description" content="AMPY ofrece soporte de redes, instalación de cámaras CCTV, mantenimiento de equipos de cómputo, desarrollo web y aplicaciones móviles.">
+    <!-- Aplica el tema guardado ANTES de pintar la página (evita el parpadeo al cambiar de página) -->
+    <script>
+        (function () {
+            var h = document.documentElement;
+            h.classList.add('js', 'sin-transicion');
+            try {
+                if (localStorage.getItem('ampy-tema') === 'claro') { h.classList.add('light-mode'); }
+            } catch (e) { /* sin almacenamiento: se queda en modo oscuro */ }
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header>
+        <div class="logo">
+            <a href="index.html" class="dont"><img src="img/logo_men.png" alt="AMPY - Desarrollo y Soluciones Tecnológicas (ir al inicio)"></a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+            <span class="menu-toggle__barras" aria-hidden="true"></span>
+        </button>
+
+        <nav class="contenido" id="menu-principal" aria-label="Menú principal">
+            <div class="cont-dark">
+                <label class="caja">
+                    <input type="checkbox" id="checkbox" class="cambiar_color" aria-label="Cambiar entre modo oscuro y modo claro">
+                    <span class="slider" aria-hidden="true"></span>
+                </label>
+            </div>
+            <!-- Elemento con submenú desplegable -->
+            <div class="dropdown">
+                <a class="nav" href="index.html#servicios" aria-haspopup="true">Nuestros Servicios ▾</a>
+
+                <div class="cont-serv">
+                    <a class="dropdown-item" href="redes-camaras.html">Soporte de Redes y Cámaras</a>
+                    <a class="dropdown-item" href="mantenimiento.html">Mantenimiento de Equipos</a>
+                    <a class="dropdown-item" href="desarrollo.html">Desarrollo Web</a>
+                    <a class="dropdown-item" href="apps.html">Desarrollo de Apps</a>
+                </div>
+            </div>
+            <a class="nav" href="nosotros.html">Sobre Nosotros</a>
+            <a class="btn-cta" href="index.html#form-whatsapp">Contacto / Cotizar</a>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <div class="content-container">
+            <div class="page-header">
+                <span class="badge">Desarrollo y Soluciones Tecnológicas</span>
+                <h1 class="page-title">Tecnología que mantiene tu negocio conectado, seguro y en línea</h1>
+                <p class="lead">En AMPY unimos el soporte técnico de infraestructura con el desarrollo de software: redes, cámaras de seguridad, mantenimiento de equipos, sitios web y aplicaciones móviles, todo con un solo equipo.</p>
+                <div class="hero-actions">
+                    <a class="btn-cta" href="#form-whatsapp">Solicitar cotización</a>
+                    <a class="btn-secondary" href="#servicios">Ver servicios</a>
+                </div>
+            </div>
+
+            <section class="why-section" id="servicios">
+                <h2 class="why-title">Nuestros servicios</h2>
+                <div class="cards-grid">
+                <div class="feature-card service-card">
+                    <div class="card-icon" aria-hidden="true">📹</div>
+                    <h3 class="card-heading">Soporte de Redes y Cámaras</h3>
+                    <p class="card-description">Instalación de cámaras CCTV e IP, cableado estructurado, Wi-Fi y soporte de redes para casas, oficinas y negocios.</p>
+                    <a class="service-link" href="redes-camaras.html">Conocer más →</a>
+                </div>
+                <div class="feature-card service-card">
+                    <div class="card-icon" aria-hidden="true">🛠️</div>
+                    <h3 class="card-heading">Mantenimiento de Equipos</h3>
+                    <p class="card-description">Mantenimiento preventivo y correctivo de computadoras y laptops, instalación de software y recuperación de información.</p>
+                    <a class="service-link" href="mantenimiento.html">Conocer más →</a>
+                </div>
+                <div class="feature-card service-card">
+                    <div class="card-icon" aria-hidden="true">🌐</div>
+                    <h3 class="card-heading">Desarrollo Web</h3>
+                    <p class="card-description">Sitios corporativos, páginas de aterrizaje, blogs y tiendas en línea con diseño responsivo y enfoque en resultados.</p>
+                    <a class="service-link" href="desarrollo.html">Conocer más →</a>
+                </div>
+                <div class="feature-card service-card">
+                    <div class="card-icon" aria-hidden="true">📱</div>
+                    <h3 class="card-heading">Desarrollo de Apps</h3>
+                    <p class="card-description">Aplicaciones móviles a la medida para gestionar pedidos, reservas, catálogos y procesos internos de tu negocio.</p>
+                    <a class="service-link" href="apps.html">Conocer más →</a>
+                </div>
+                </div>
+            </section>
+
+            <section class="about-card">
+                <h2 class="section-title">Soluciones a la medida de tu negocio</h2>
+                <p class="about-text">Evaluamos primero lo que realmente necesitas y después te proponemos una solución clara, con alcance y tiempos definidos. Conoce más sobre nuestra forma de trabajar en <a class="service-link" href="nosotros.html">Sobre Nosotros</a>.</p>
+            </section>
+
+            <section class="why-section" id="contacto">
+                <h2 class="why-title">Contacto y cotizaciones</h2>
+                <div class="cards-grid contact-grid">
+                    <div class="feature-card contact-item">
+                        <div class="card-icon" aria-hidden="true">📧</div>
+                        <h3 class="card-heading">Escríbenos</h3>
+                        <p class="card-description">Cuéntanos qué servicio necesitas y te responderemos con una propuesta.</p>
+                        <a href="mailto:contacto@ampy.com?subject=Solicitud%20de%20cotizaci%C3%B3n">contacto@ampy.com</a>
+                    </div>
+                    <div class="feature-card contact-item">
+                        <div class="card-icon" aria-hidden="true">📱</div>
+                        <h3 class="card-heading">Llámanos</h3>
+                        <p class="card-description">Resolvemos tus dudas y agendamos una visita o una reunión para evaluar tu proyecto.</p>
+                        <a href="tel:+525656822864">+52 56 5682 2864</a>
+                        <a href="https://wa.me/525656822864" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+                    </div>
+                    <div class="feature-card contact-item">
+                        <div class="card-icon" aria-hidden="true">📝</div>
+                        <h3 class="card-heading">Qué incluir en tu mensaje</h3>
+                        <p class="card-description">Servicio de interés, ubicación (si es instalación o soporte en sitio), descripción breve del problema o proyecto y fecha estimada.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-card" id="formulario">
+                <h2 class="section-title">Envíanos tu solicitud por WhatsApp</h2>
+                <p class="section-intro">Completa tus datos y al enviar se abrirá WhatsApp con tu mensaje listo para mandarlo a AMPY.</p>
+
+                <form id="form-whatsapp" class="contact-form" data-whatsapp="525656822864" novalidate>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="nombre">Nombre completo *</label>
+                            <input type="text" id="nombre" name="nombre" autocomplete="name" required maxlength="80">
+                        </div>
+                        <div class="form-field">
+                            <label for="telefono">Teléfono *</label>
+                            <input type="tel" id="telefono" name="telefono" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="Ej. 55 1234 5678" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="correo">Correo electrónico *</label>
+                            <input type="email" id="correo" name="correo" autocomplete="email" maxlength="100" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="servicio">Servicio de interés *</label>
+                            <select id="servicio" name="servicio" required>
+                                <option value="">Selecciona un servicio</option>
+                                <option>Soporte de redes y cámaras</option>
+                                <option>Mantenimiento de equipos</option>
+                                <option>Desarrollo web</option>
+                                <option>Desarrollo de apps</option>
+                                <option>Otro</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="mensaje">Cuéntanos qué necesitas *</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required maxlength="800" placeholder="Describe tu proyecto o el problema, tu ubicación (si es servicio en sitio) y la fecha estimada."></textarea>
+                    </div>
+
+                    <p class="form-error" id="form-error" role="alert" hidden></p>
+
+                    <button type="submit" class="btn-cta btn-whatsapp">Enviar por WhatsApp</button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    <noscript><p class="form-status">Activa JavaScript para usar el formulario o escríbenos directamente: <a href="https://wa.me/525656822864">abrir WhatsApp</a>.</p></noscript>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <div class="footer-brand">AMPY</div>
+                <div class="footer-tagline">Desarrollo y Soluciones Tecnológicas</div>
+            </div>
+
+            <div class="footer-contact">
+                <a href="tel:+525656822864"><span aria-hidden="true">📱</span> +52 56 5682 2864</a>
+                <a href="mailto:contacto@ampy.com"><span aria-hidden="true">📧</span> contacto@ampy.com</a>
+            </div>
+        </div>
+
+        <p>&copy; 2026 - AMPY | Desarrollo y Soluciones Tecnológicas.<br> Todos los derechos reservados.</p>
+    </footer>
+    <script src="visual.js"></script>
+</body>
+
+</html>

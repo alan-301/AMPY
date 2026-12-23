@@ -1,0 +1,216 @@
+// ==========================================================================
+// Navegación principal (Mobile First)
+//   - Móvil/tablet (< lg): menú colapsado con botón hamburguesa
+//   - Escritorio (>= lg): enlaces centrados horizontal y verticalmente
+// ==========================================================================
+@use '../base' as *;
+
+// --- Botón hamburguesa (solo móvil/tablet; requiere JS) ---
+.menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--text-light);
+  background: var(--hover-bg);
+  border: 1px solid var(--border-cyan);
+  border-radius: $radio-boton;
+  cursor: pointer;
+
+  // Sin JavaScript el menú queda visible, así que el botón no se muestra
+  .js & {
+    display: flex;
+  }
+
+  @include bp-up(lg) {
+    .js & {
+      display: none;
+    }
+  }
+}
+
+.menu-toggle__barras,
+.menu-toggle__barras::before,
+.menu-toggle__barras::after {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.menu-toggle__barras {
+  position: relative;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    left: 0;
+  }
+
+  &::before {
+    top: -7px;
+  }
+
+  &::after {
+    top: 7px;
+  }
+}
+
+// Estado abierto: las 3 barras forman una "X"
+.menu-toggle[aria-expanded='true'] .menu-toggle__barras {
+  background: transparent;
+
+  &::before {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  &::after {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+}
+
+// --- Contenedor del menú ---
+.contenido {
+  @include flex(column, center, center, 0.5rem);
+  flex: 1 1 100%; // En móvil ocupa su propia fila, debajo del logo y el botón
+  padding: 1rem;
+  background: var(--hover-bg);
+  border-radius: 1rem;
+
+  // Con JS activo, el menú móvil permanece colapsado hasta pulsar el botón
+  .js &:not(.is-open) {
+    display: none;
+  }
+
+  // Escritorio: fila centrada en el espacio libre, alineada al centro vertical
+  @include bp-up(lg) {
+    flex: 1 1 auto;
+    padding: 0;
+    background: transparent;
+    border-radius: 0;
+
+    &,
+    .js &:not(.is-open) {
+      @include flex(row, center, center, 1.5rem, wrap);
+    }
+  }
+
+  @include bp-up(xl) {
+    gap: 2rem;
+  }
+}
+
+.cont-dark {
+  @include flex-centro;
+}
+
+// --- Enlaces: solo la clase .nav recibe estilo de menú ---
+.nav {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1.2rem;
+  text-align: center;
+  text-decoration: none;
+  color: var(--text-light);
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: var(--bg-card-hover);
+    border-radius: 2rem;
+    color: var(--primary-color);
+  }
+
+  &[aria-current='page'] {
+    border-bottom: 2px solid var(--heading-color);
+    border-radius: 0;
+  }
+
+  @include bp-up(lg) {
+    display: inline-block;
+    width: auto;
+
+    &:hover {
+      background: var(--hover-bg);
+    }
+  }
+}
+
+// --- Submenú "Nuestros Servicios" ---
+.dropdown {
+  position: relative;
+  width: 100%;
+  text-align: center;
+
+  @include bp-up(lg) {
+    display: inline-block;
+    width: auto;
+    text-align: left;
+  }
+}
+
+// Móvil: el submenú se muestra siempre dentro del panel (no hay hover táctil)
+.cont-serv {
+  position: static;
+  width: 100%;
+  margin-top: 0.25rem;
+  padding: 0.25rem 0;
+  border-left: 2px solid var(--border-cyan);
+
+  // Escritorio: panel flotante que aparece con hover o foco de teclado
+  @include bp-up(lg) {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 260px;
+    margin-top: 0;
+    padding: 10px 0;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-cyan);
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+    z-index: 1000; // Por encima del contenido principal
+  }
+}
+
+.dropdown:hover .cont-serv,
+.dropdown:focus-within .cont-serv {
+  @include bp-up(lg) {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-item {
+  display: block;
+  padding: 10px 20px;
+  font-size: 14px;
+  text-decoration: none;
+  color: var(--text-muted, #b0bec5);
+  transition: all 0.3s ease;
+
+  &:hover {
+    color: var(--accent-cyan-light, #90e0ef);
+    background-color: rgba(0, 180, 216, 0.1);
+    padding-left: 25px;
+  }
+}
+
+// Botón de contacto dentro del menú
+.contenido .btn-cta {
+  width: 100%;
+  text-align: center;
+
+  @include bp-up(lg) {
+    width: auto;
+  }
+}

@@ -1,0 +1,56 @@
+// ==========================================================================
+// Encabezado y logo (Mobile First)
+// ==========================================================================
+@use '../base' as *;
+
+header {
+  @include flex(row, space-between, center, 0.75rem, wrap);
+  padding: 0.75rem 1rem;
+  background: var(--header-bg);
+  transition: background $transicion-tema ease;
+
+  @include bp-up(md) {
+    padding: 1rem 2rem;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  flex: 1 1 auto;
+
+  @include bp-up(lg) {
+    flex: 0 0 auto;
+  }
+}
+
+// Enlace del logo (sin padding ni fondo hover de menú)
+.dont {
+  display: block;
+  padding: 0;
+  text-decoration: none;
+}
+
+.logo img {
+  display: block;
+  width: auto;
+  height: 4.5rem; // Móvil
+  border-radius: 0; // Logo plano, sin bordes redondeados
+
+  @include bp-up(md) {
+    height: 5.5rem;
+  }
+
+  @include bp-up(lg) {
+    height: 8rem;
+  }
+
+  @include bp-up(xl) {
+    height: 10rem;
+  }
+}
+
+// Logo legible sobre el extremo cian del encabezado en modo oscuro
+html:not(.light-mode) .logo img {
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.85)) drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+}

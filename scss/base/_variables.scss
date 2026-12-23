@@ -1,0 +1,83 @@
+// ==========================================================================
+// Variables de diseño de AMPY
+// ==========================================================================
+
+// --- Breakpoints (Mobile First: se usan con min-width) ---
+// Si cambias "lg", actualiza también BREAKPOINT_MENU en visual.js
+$breakpoints: (
+  sm: 576px,
+  md: 768px,
+  lg: 1024px,
+  xl: 1280px
+);
+
+// --- Tipografía ---
+$fuente-base: 'Inter', sans-serif;
+
+// --- Colores de marca (fijos, no cambian con el tema) ---
+$cian-marca: #00b4d8;
+$cian-claro: #38bdf8;
+$azul-profundo: #0b132b;
+$azul-enlace-claro: #0369a1;
+
+// --- Medidas ---
+$ancho-contenedor: 1100px;
+$radio-tarjeta: 12px;
+$radio-boton: 8px;
+$transicion-tema: 0.8s;
+
+// --- Temas ---
+// Cada clave se convierte en una variable CSS (--clave) para poder
+// cambiar de modo oscuro a claro en tiempo real desde JavaScript.
+
+// Modo oscuro (valores por defecto en :root)
+$tema-oscuro: (
+  'primary-color': #00f2fe,
+  'secondary-color': #12283d,
+  'bg-dark': #0f1729,
+  'card-bg': #1e293b,
+  'text-light': #f8fafc,
+  'bg-dark-card': #ffffff0a,
+  'bg-card-hover': #00b4d814,
+  'primary-blue': #0f172a,
+  'accent-cyan': #00b4d8,
+  'accent-cyan-light': #38bdf8,
+  'text-muted': #94a3b8,
+  'border-color': #ffffff1a,
+  'border-cyan': #00b4d84d,
+  'box-shadow': (0 10px 30px -10px rgba(0, 0, 0, 0.5)),
+  'transition': (all 0.3s ease),
+  'card_quien': #ffffff0a,
+  'heading-color': #00b4d8,
+  'body-text': #b0bec5,
+  'strong-text': #ffffff,
+  'slogan-color': #90e0ef,
+  'header-bg': linear-gradient(135deg, var(--primary-color), var(--secondary-color)),
+  'footer-bg': var(--bg-dark),
+  'hover-bg': rgba(0, 1, 2, 0.947),
+  'error-color': #f87171,
+  'error-bg': rgba(248, 113, 113, 0.12)
+);
+
+// Modo claro: solo las variables que cambian (tonos azulados, texto oscuro)
+$tema-claro: (
+  'bg-dark': #e6f3fc,
+  'secondary-color': #375f8d,
+  'primary-color': #0369a1,
+  'card-bg': #ffffff,
+  'card_quien': #ffffff,
+  'text-light': #0f2a43,
+  'text-muted': #3e5c76,
+  'accent-cyan-light': #0369a1,
+  'border-color': #0f2a4326,
+  'heading-color': #0369a1,
+  'body-text': #2c4a64,
+  'strong-text': #0b2540,
+  'slogan-color': #0b4f7a,
+  'header-bg': linear-gradient(135deg, #cfeafb, #8cc8ee),
+  'footer-bg': #d3e8f7,
+  'hover-bg': rgba(255, 255, 255, 0.75),
+  'box-shadow': (0 10px 30px -10px rgba(15, 42, 67, 0.25)),
+  'error-color': #b91c1c,
+  'error-bg': rgba(185, 28, 28, 0.08)
+);

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mantenimiento de Equipos de Cómputo | AMPY</title>
+    <meta name="description" content="Mantenimiento preventivo y correctivo de computadoras y laptops, instalación de software, optimización y recuperación de información.">
+    <!-- Aplica el tema guardado ANTES de pintar la página (evita el parpadeo al cambiar de página) -->
+    <script>
+        (function () {
+            var h = document.documentElement;
+            h.classList.add('js', 'sin-transicion');
+            try {
+                if (localStorage.getItem('ampy-tema') === 'claro') { h.classList.add('light-mode'); }
+            } catch (e) { /* sin almacenamiento: se queda en modo oscuro */ }
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header>
+        <div class="logo">
+            <a href="index.html" class="dont"><img src="img/logo_men.png" alt="AMPY - Desarrollo y Soluciones Tecnológicas (ir al inicio)"></a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+            <span class="menu-toggle__barras" aria-hidden="true"></span>
+        </button>
+
+        <nav class="contenido" id="menu-principal" aria-label="Menú principal">
+            <div class="cont-dark">
+                <label class="caja">
+                    <input type="checkbox" id="checkbox" class="cambiar_color" aria-label="Cambiar entre modo oscuro y modo claro">
+                    <span class="slider" aria-hidden="true"></span>
+                </label>
+            </div>
+            <!-- Elemento con submenú desplegable -->
+            <div class="dropdown">
+                <a class="nav" href="index.html#servicios" aria-haspopup="true">Nuestros Servicios ▾</a>
+
+                <div class="cont-serv">
+                    <a class="dropdown-item" href="redes-camaras.html">Soporte de Redes y Cámaras</a>
+                    <a class="dropdown-item" href="mantenimiento.html">Mantenimiento de Equipos</a>
+                    <a class="dropdown-item" href="desarrollo.html">Desarrollo Web</a>
+                    <a class="dropdown-item" href="apps.html">Desarrollo de Apps</a>
+                </div>
+            </div>
+            <a class="nav" href="nosotros.html">Sobre Nosotros</a>
+            <a class="btn-cta" href="index.html#contacto">Contacto / Cotizar</a>
+        </nav>
+    </header>
+
+    <main id="contenido">
+        <div class="content-container">
+            <div class="page-header">
+                <span class="badge">Servicio</span>
+                <h1 class="page-title">Mantenimiento de equipos de cómputo</h1>
+                <p class="lead">Mantenemos tus computadoras y laptops en buen estado para que trabajes sin interrupciones, con diagnósticos claros y sin cambiar piezas que no hace falta cambiar.</p>
+                <div class="hero-actions">
+                    <a class="btn-cta" href="index.html?servicio=Mantenimiento%20de%20equipos#formulario">Solicitar cotización</a>
+                    <a class="btn-secondary" href="index.html#servicios">Ver todos los servicios</a>
+                </div>
+            </div>
+
+            <section class="about-card">
+                <h2 class="section-title">¿Qué incluye?</h2>
+                <p class="section-intro">Atendemos equipos de casa, oficina y pequeños negocios, en sitio o en taller.</p>
+                <ul class="check-list">
+                    <li><strong>Mantenimiento preventivo:</strong> limpieza interna y externa, cambio de pasta térmica y revisión de temperaturas y ventilación.</li>
+                    <li><strong>Mantenimiento correctivo:</strong> diagnóstico y reparación de fallas de hardware, y reemplazo de componentes cuando sea necesario.</li>
+                    <li><strong>Software:</strong> instalación y configuración de sistema operativo, controladores, actualizaciones y programas.</li>
+                    <li><strong>Seguridad:</strong> revisión y eliminación de virus y malware, y configuración de protección básica.</li>
+                    <li><strong>Optimización:</strong> mejoras de rendimiento, como ampliación de memoria RAM o cambio a unidades de estado sólido (SSD).</li>
+                    <li><strong>Respaldo y recuperación:</strong> copia de seguridad de tu información y recuperación de archivos cuando es posible.</li>
+                    <li><strong>Periféricos:</strong> configuración de impresoras, redes locales y otros dispositivos conectados a tu equipo.</li>
+                </ul>
+            </section>
+            <section class="why-section">
+                <h2 class="why-title">Beneficios</h2>
+                <div class="cards-grid">
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">⏳</div>
+                    <h3 class="card-heading">Mayor vida útil</h3>
+                    <p class="card-description">Un equipo con mantenimiento regular dura más y rinde mejor.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">⚡</div>
+                    <h3 class="card-heading">Menos interrupciones</h3>
+                    <p class="card-description">Prevenimos fallas antes de que detengan tu trabajo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">🔐</div>
+                    <h3 class="card-heading">Información protegida</h3>
+                    <p class="card-description">Cuidamos tus datos con respaldos y medidas básicas de seguridad.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon" aria-hidden="true">🔍</div>
+                    <h3 class="card-heading">Diagnóstico transparente</h3>
+                    <p class="card-description">Te explicamos qué falla y qué solución conviene antes de intervenir.</p>
+                </div>
+                </div>
+            </section>
+            <section class="why-section">
+                <h2 class="why-title">Cómo trabajamos</h2>
+                <div class="cards-grid">
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">1</span>
+                    <h3 class="card-heading">Revisión inicial</h3>
+                    <p class="card-description">Revisamos el equipo y los síntomas que presenta.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">2</span>
+                    <h3 class="card-heading">Diagnóstico y presupuesto</h3>
+                    <p class="card-description">Te informamos la causa, las opciones y el costo antes de comenzar.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">3</span>
+                    <h3 class="card-heading">Mantenimiento o reparación</h3>
+                    <p class="card-description">Realizamos el trabajo acordado y probamos el equipo.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="step-number" aria-hidden="true">4</span>
+                    <h3 class="card-heading">Entrega y recomendaciones</h3>
+                    <p class="card-description">Te devolvemos el equipo con recomendaciones para su buen uso.</p>
+                </div>
+                </div>
+            </section>
+            <section class="cta-band">
+                <h2>¿Tu equipo va lento o presenta fallas?</h2>
+                <p>Cuéntanos qué necesitas y te enviaremos una propuesta clara, sin compromiso y sin servicios innecesarios.</p>
+                <a class="btn-cta" href="index.html#contacto">Contacto / Cotizar</a>
+                <div class="other-services" aria-label="Otros servicios de AMPY">
+                    <a href="redes-camaras.html">Soporte de Redes y Cámaras</a><a href="desarrollo.html">Desarrollo Web</a><a href="apps.html">Desarrollo de Apps</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <div class="footer-brand">AMPY</div>
+                <div class="footer-tagline">Desarrollo y Soluciones Tecnológicas</div>
+            </div>
+
+            <div class="footer-contact">
+                <a href="tel:+525656822864"><span aria-hidden="true">📱</span> +52 56 5682 2864</a>
+                <a href="mailto:contacto@ampy.com"><span aria-hidden="true">📧</span> contacto@ampy.com</a>
+            </div>
+        </div>
+
+        <p>&copy; 2026 - AMPY | Desarrollo y Soluciones Tecnológicas.<br> Todos los derechos reservados.</p>
+    </footer>
+    <script src="visual.js"></script>
+</body>
+
+</html>
