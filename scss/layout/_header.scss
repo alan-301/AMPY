@@ -10,7 +10,7 @@ header {
   transition: background $transicion-tema ease;
 
   @include bp-up(md) {
-    padding: 1rem 2rem;
+    padding: 0rem 2rem;
   }
 }
 
@@ -46,7 +46,7 @@ header {
   }
 
   @include bp-up(xl) {
-    height: 10rem;
+    height: 8rem;
   }
 }
 

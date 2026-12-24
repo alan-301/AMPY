@@ -96,7 +96,7 @@
 
     &,
     .js &:not(.is-open) {
-      @include flex(row, center, center, 1.5rem, wrap);
+      @include flex(row, flex-end, center, 1.5rem, wrap);
     }
   }
 
@@ -122,7 +122,7 @@
   &:hover {
     background: var(--bg-card-hover);
     border-radius: 2rem;
-    color: var(--primary-color);
+    color: #f9ff1c;
   }
 
   &[aria-current='page'] {
@@ -135,7 +135,7 @@
     width: auto;
 
     &:hover {
-      background: var(--hover-bg);
+      background: linear-gradient(290deg, #ba5f5f, #0089ffa3);;
     }
   }
 }

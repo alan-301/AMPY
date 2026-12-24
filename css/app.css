@@ -85,7 +85,7 @@ header {
 }
 @media (min-width: 768px) {
   header {
-    padding: 1rem 2rem;
+    padding: 0rem 2rem;
   }
 }
 
@@ -124,7 +124,7 @@ header {
 }
 @media (min-width: 1280px) {
   .logo img {
-    height: 10rem;
+    height: 8rem;
   }
 }
 
@@ -216,7 +216,7 @@ html:not(.light-mode) .logo img {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: center;
     gap: 1.5rem;
   }
@@ -248,7 +248,7 @@ html:not(.light-mode) .logo img {
 .nav:hover {
   background: var(--bg-card-hover);
   border-radius: 2rem;
-  color: var(--primary-color);
+  color: #f9ff1c;
 }
 .nav[aria-current=page] {
   border-bottom: 2px solid var(--heading-color);
@@ -260,7 +260,7 @@ html:not(.light-mode) .logo img {
     width: auto;
   }
   .nav:hover {
-    background: var(--hover-bg);
+    background: linear-gradient(290deg, #ba5f5f, rgba(0, 137, 255, 0.6392156863));
   }
 }
 
@@ -512,7 +512,7 @@ input:checked + .slider::before {
   text-decoration: none;
   cursor: pointer;
   color: #0b132b;
-  background: linear-gradient(135deg, var(--accent-cyan), #38bdf8);
+  background: linear-gradient(135deg, var(--accent-cyan), #08ff68);
   box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3);
   transition: var(--transition);
 }

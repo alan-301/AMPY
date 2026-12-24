@@ -7,7 +7,7 @@
 .btn-cta {
   @include boton-base;
   color: $azul-profundo; // Texto oscuro: contraste AA sobre el cian
-  background: linear-gradient(135deg, var(--accent-cyan), #{$cian-claro});
+  background: linear-gradient(135deg, var(--accent-cyan), #08ff68);
   box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3);
   transition: var(--transition);
 
