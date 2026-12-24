@@ -85,7 +85,7 @@ header {
 }
 @media (min-width: 768px) {
   header {
-    padding: 0rem 2rem;
+    padding: 1rem 2rem;
   }
 }
 
@@ -124,7 +124,7 @@ header {
 }
 @media (min-width: 1280px) {
   .logo img {
-    height: 8rem;
+    height: 10rem;
   }
 }
 
@@ -216,7 +216,7 @@ html:not(.light-mode) .logo img {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    justify-content: flex-end;
+    justify-content: center;
     align-items: center;
     gap: 1.5rem;
   }
@@ -248,7 +248,7 @@ html:not(.light-mode) .logo img {
 .nav:hover {
   background: var(--bg-card-hover);
   border-radius: 2rem;
-  color: black;
+  color: var(--primary-color);
 }
 .nav[aria-current=page] {
   border-bottom: 2px solid var(--heading-color);
@@ -260,7 +260,7 @@ html:not(.light-mode) .logo img {
     width: auto;
   }
   .nav:hover {
-    background: rgb(31 225 187 / 95%);
+    background: var(--hover-bg);
   }
 }
 
@@ -512,7 +512,7 @@ input:checked + .slider::before {
   text-decoration: none;
   cursor: pointer;
   color: #0b132b;
-  background: linear-gradient(135deg, var(--accent-cyan), #16fd3d);
+  background: linear-gradient(135deg, var(--accent-cyan), #38bdf8);
   box-shadow: 0 4px 15px rgba(0, 180, 216, 0.3);
   transition: var(--transition);
 }
