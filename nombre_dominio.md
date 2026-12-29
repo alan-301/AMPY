@@ -1,2 +1,0 @@
-# ampysoluciones.com.mx
-
