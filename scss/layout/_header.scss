@@ -52,5 +52,6 @@ header {
 
 // Logo legible sobre el extremo cian del encabezado en modo oscuro
 html:not(.light-mode) .logo img {
-  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.85)) drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.85)) drop-shadow(0 0 1px rgba(255, 255, 255, 0.5));   
 }
+

@@ -52,7 +52,7 @@ $tema-oscuro: (
   'body-text': #b0bec5,
   'strong-text': #ffffff,
   'slogan-color': #90e0ef,
-  'header-bg': linear-gradient(135deg, var(--primary-color), var(--secondary-color)),
+  'header-bg': linear-gradient(135deg, rgb(0 186 195), rgba(48, 199, 185, 0.4)), 
   'footer-bg': var(--bg-dark),
   'hover-bg': rgba(0, 1, 2, 0.947),
   'error-color': #f87171,

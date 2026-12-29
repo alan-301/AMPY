@@ -20,7 +20,7 @@
   --body-text: #b0bec5;
   --strong-text: #ffffff;
   --slogan-color: #90e0ef;
-  --header-bg: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  --header-bg: linear-gradient(135deg, rgb(0, 186, 195), rgba(48, 199, 185, 0.4));
   --footer-bg: var(--bg-dark);
   --hover-bg: rgba(0, 1, 2, 0.947);
   --error-color: #f87171;
@@ -129,7 +129,7 @@ header {
 }
 
 html:not(.light-mode) .logo img {
-  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.85)) drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.85)) drop-shadow(0 0 1px rgba(255, 255, 255, 0.5));
 }
 
 .menu-toggle {
